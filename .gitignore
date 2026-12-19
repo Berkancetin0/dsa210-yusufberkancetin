@@ -1,0 +1,12 @@
+# Raw personal exports (purchase history page, library page) - never published
+data/raw/
+
+# Logs, caches, environments
+*.log
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Local drafts
+README_final_draft.md
