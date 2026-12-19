@@ -1,7 +1,13 @@
 # Do I Actually Play the Games I Buy on Sale?
 **DSA 210 course project** · Yusuf Berkan Çetin
 
-> 🚧 **Status: project proposal.** Data collection and analysis are in progress; results will be added here.
+> 🚧 **Status: data collection done, analysis in progress.** Results will be added here.
+
+## Progress
+- [x] Project proposal
+- [x] Data collection & preparation — [`src/`](src/), cleaned tables in [`data/processed/`](data/processed/)
+- [ ] Exploratory analysis & hypothesis tests
+- [ ] Machine learning & final report
 
 ## Motivation
 Steam sales are designed to make "−80%" feel like a bargain. But a game you never play is not a bargain at any

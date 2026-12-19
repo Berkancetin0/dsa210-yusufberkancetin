@@ -1,0 +1,239 @@
+appid,name,hours,last_played,store_type,is_free,multiplayer,singleplayer,genre_action,genre_indie,genre_casual,genre_rpg,genre_strategy,genre_sim,early_access,release_date,metacritic,reviews_total,review_score,list_price_usd_now,acquired
+252950,Rocket League,981.4,2025-07-27,game,False,True,True,True,True,False,False,False,False,False,2015-07-06,86.0,583220.0,0.8735039950618977,,bought
+730,Counter-Strike 2,822.2,2026-05-09,game,True,True,False,True,False,False,False,False,False,False,2012-08-21,,10015126.0,0.8573652493238727,,free-to-play
+440,Team Fortress 2,604.9,2020-10-13,game,True,True,False,True,False,False,False,False,False,False,2007-10-10,92.0,1264906.0,0.9111554534487147,,free-to-play
+359550,Tom Clancy's Rainbow Six Siege,570.8,2026-09-26,game,True,True,True,True,False,False,False,False,False,False,2015-12-01,,1577502.0,0.8202715432373461,,bought
+4000,Garry's Mod,447.9,2026-06-27,game,False,True,True,False,True,True,False,False,True,False,2006-11-29,,1103920.0,0.9699316979491267,9.99,bought
+2767030,Marvel Rivals,423.7,2026-09-25,game,True,True,False,True,False,True,True,True,False,False,2024-12-05,,430312.0,0.7492493818438715,,free-to-play
+271590,Grand Theft Auto V Legacy,397.9,2024-06-30,game,False,True,True,True,False,False,False,False,False,False,2015-04-13,96.0,1990556.0,0.8741175832280026,,bought
+2357570,Overwatch®,338.3,2026-10-16,game,True,True,False,True,False,False,False,False,False,False,2023-08-10,,0.0,,,free-to-play
+2073850,THE FINALS,214.3,2026-10-28,game,True,True,False,True,False,False,False,False,False,False,2023-12-07,,0.0,,,free-to-play
+431960,Wallpaper Engine,98.8,2026-09-19,game,False,False,False,False,True,True,False,False,False,False,2018-11-16,,958794.0,0.9754420657617799,4.99,software
+671860,BattleBit Remastered,77.1,2026-06-06,game,False,True,False,True,False,False,False,False,False,True,2023-06-15,,127707.0,0.8185220857118247,14.99,bought
+578080,PUBG: BATTLEGROUNDS,66.3,2025-04-24,game,True,True,False,True,False,False,False,False,False,False,2017-12-21,,2741997.0,0.6053883355816947,,bought
+433850,Z1 Battle Royale,64.9,2017-12-30,game,True,True,False,True,False,False,False,False,False,False,2018-02-28,70.0,202196.0,0.5589378622722507,,bought
+431730,Aseprite,64.3,2026-08-09,game,False,False,False,False,False,False,False,False,False,False,2016-02-22,,21766.0,0.9885601396673711,19.99,software
+218620,PAYDAY 2,58.7,2020-03-08,game,False,True,True,True,False,False,True,False,False,False,2013-08-13,79.0,447314.0,0.8990910188368797,9.99,gift/family/other
+632360,Risk of Rain 2,54.6,2026-10-10,game,False,True,True,True,True,False,False,False,False,False,2020-08-11,85.0,243487.0,0.9391261135091401,24.99,bought
+346110,ARK: Survival Evolved,53.0,2025-02-04,game,False,True,True,True,True,False,True,False,False,False,2017-08-27,70.0,590456.0,0.8391463546818052,14.99,bought
+242760,The Forest,50.9,2023-03-24,game,False,True,True,True,True,False,False,False,True,False,2018-04-30,83.0,586543.0,0.9557338507151223,19.99,bought
+269210,Hero Siege,34.5,2024-07-11,game,False,True,True,True,True,False,True,False,False,False,2014-01-29,,37073.0,0.6727267822943922,7.99,bought
+1204050,Pixel Studio - best pixel art editor,30.3,2023-09-17,game,True,False,False,False,False,False,False,False,False,False,2019-12-24,,4775.0,0.9593717277486911,,free-to-play
+2780980,LOCKDOWN Protocol,29.4,2026-03-01,game,False,True,False,True,True,True,False,True,False,False,2025-11-18,,16793.0,0.8595248020008337,9.99,bought
+2807960,Battlefield™ 6,29.3,2026-10-01,game,False,True,True,True,False,False,False,False,False,False,2025-10-10,82.0,0.0,,69.99,bought
+1422450,Deadlock,28.8,2026-11-08,game,False,True,False,True,False,False,False,False,False,False,,,0.0,,,gift/family/other
+1966720,Lethal Company,28.8,2025-07-08,game,False,True,True,True,True,False,False,False,False,True,2023-10-23,,412525.0,0.9698539482455609,9.99,bought
+945360,Among Us,28.5,2024-07-29,game,False,True,False,False,False,True,False,False,False,False,2018-11-16,85.0,665831.0,0.9234971036193869,4.99,bought
+739630,Phasmophobia,27.9,2026-02-16,game,False,True,True,True,True,False,False,False,False,True,2020-09-18,,689029.0,0.9456539565098131,19.99,gift/family/other
+1145360,Hades,26.0,2025-07-10,game,False,False,True,True,True,False,True,False,False,False,2020-09-17,93.0,288547.0,0.9797675941874288,24.99,bought
+3764200,Resident Evil Requiem,25.3,2026-07-30,game,False,False,True,True,False,False,False,False,False,False,2026-02-26,92.0,0.0,,69.99,gift/family/other
+553850,HELLDIVERS™ 2,25.1,2026-10-01,game,False,True,False,True,False,False,False,False,False,False,2024-02-08,,860594.0,0.7412821841658204,39.99,gift/family/other
+444090,Paladins,24.0,2022-07-18,game,True,True,False,True,False,False,False,True,False,False,2018-05-08,83.0,345232.0,0.8505323956064328,,free-to-play
+1203620,Enshrouded,22.1,2026-09-11,game,False,True,True,True,True,False,True,False,False,False,2026-10-15,,107132.0,0.8673785610275174,39.99,bought
+239140,Dying Light,21.4,2020-12-01,game,False,True,True,True,False,False,True,False,False,False,2015-01-26,87.0,378478.0,0.952324837903392,24.99,bought
+504370,Battlerite,21.2,2023-01-22,game,True,True,True,True,False,False,False,False,False,False,2017-11-08,85.0,59428.0,0.8477990172982433,,free-to-play
+1145350,Hades II,21.0,2026-06-12,game,False,False,True,True,True,False,True,False,False,False,2025-09-25,94.0,117030.0,0.9571819191660258,29.99,gift/family/other
+3527290,PEAK,16.7,2026-03-18,game,False,True,True,True,True,False,False,False,False,False,2025-06-16,,0.0,,7.99,bought
+1943950,Escape the Backrooms,15.5,2026-06-27,game,False,True,True,True,True,False,False,False,False,False,2025-10-23,,142607.0,0.8993878280869803,9.99,gift/family/other
+2524890,Pixel Gun 3D: PC Edition,15.1,2024-05-09,game,True,True,True,True,False,False,False,False,False,False,2024-04-02,,0.0,,,free-to-play
+2050650,Resident Evil 4,14.5,2026-07-20,game,False,False,True,True,False,False,False,False,False,False,2023-03-23,91.0,196945.0,0.9739978166493184,39.99,gift/family/other
+105600,Terraria,13.9,2023-05-19,game,False,True,True,True,True,False,True,False,False,False,2011-05-16,83.0,1253436.0,0.9753932390644596,9.99,bought
+620,Portal 2,13.3,2026-07-19,game,False,True,True,True,False,False,False,False,False,False,2011-04-18,95.0,393631.0,0.9872647225447183,9.99,bought
+2379780,Balatro,13.3,2026-10-01,game,False,False,True,False,True,True,False,True,False,False,2024-02-20,90.0,163761.0,0.9782610023143483,14.99,gift/family/other
+4704690,MECCHA CHAMELEON,13.1,2026-07-20,game,False,True,False,False,False,True,False,False,False,False,2026-06-09,,0.0,,5.99,bought
+3240220,Grand Theft Auto V Enhanced,13.0,2026-06-28,game,False,True,True,True,False,False,False,False,False,False,2025-03-04,,241523.0,0.8489584842851405,44.99,gift/family/other
+1817070,Marvel’s Spider-Man Remastered,12.5,2026-04-23,game,False,False,True,True,False,True,False,False,False,False,2022-08-12,,105320.0,0.9616502088872009,59.99,gift/family/other
+677620,Splitgate,12.4,2023-01-31,game,True,True,True,True,True,False,False,False,False,False,2019-05-24,,110276.0,0.9138525155065472,,free-to-play
+1611740,BattleBit Remastered Playtest,11.9,2023-03-20,game,False,False,False,False,False,False,False,False,False,False,2022-01-13,,0.0,,,test/demo
+291550,Brawlhalla,11.4,2023-06-18,game,True,True,True,True,True,False,False,False,False,False,2017-10-17,,417541.0,0.7942166158532934,,free-to-play
+238960,Path of Exile,11.3,2023-03-06,game,True,True,True,True,True,False,True,False,False,False,2013-10-23,86.0,251702.0,0.8905332496364748,,free-to-play
+1305420,Agrou,11.2,2023-08-03,game,False,True,False,False,True,True,False,True,False,False,2020-07-25,,2787.0,0.8740581270182992,4.99,bought
+1241100,POLYGON,11.0,2024-08-01,game,True,True,False,True,True,False,False,False,False,True,2020-03-06,,37173.0,0.7514055900788207,,free-to-play
+823130,Totally Accurate Battlegrounds,10.8,2023-02-19,game,True,True,False,True,True,False,False,False,False,False,2018-06-05,,87778.0,0.8846977602588348,,free-to-play
+559650,Witch It,10.6,2025-01-16,game,False,True,False,True,True,True,False,False,False,False,2020-10-22,,14557.0,0.8982620045339013,19.99,gift/family/other
+883710,Resident Evil 2,10.4,2026-07-28,game,False,False,True,True,False,False,False,False,False,False,2019-01-24,89.0,161884.0,0.9709236243235897,39.99,gift/family/other
+273350,Evolve Stage 2,9.5,2018-04-22,game,False,True,True,True,False,False,False,False,False,False,2015-02-10,77.0,48362.0,0.6998056325214012,,gift/family/other
+466240,Deceit,9.4,2023-01-03,game,False,True,False,True,True,False,False,False,False,False,2017-03-03,,93027.0,0.7912326528857213,,gift/family/other
+420290,Blackwake,9.3,2022-08-25,game,True,True,False,True,True,True,False,True,False,False,2020-02-19,,26065.0,0.806713984270094,,free-to-play
+1808500,ARC Raiders,8.6,2026-05-09,game,False,True,False,True,False,False,False,False,False,False,2025-10-30,,0.0,,39.99,gift/family/other
+2399830,ARK: Survival Ascended,8.2,2026-10-11,game,False,True,True,True,True,False,True,False,False,True,2023-10-25,,111443.0,0.6047396426872931,44.99,bought
+1436990,Feign,7.9,2024-07-28,game,False,True,False,False,True,True,True,True,False,False,2025-11-22,,4810.0,0.9081081081081082,4.99,bought
+3081410,Battlefield™ 6 Açık Beta,7.7,2025-08-18,game,False,False,False,False,False,False,False,False,False,False,2025-08-04,,0.0,,,test/demo
+1326470,Sons Of The Forest,7.7,2025-01-21,game,False,True,True,True,True,False,False,False,True,False,2024-02-22,,290728.0,0.886491841171129,29.99,bought
+346010,Besiege,7.6,2022-11-23,game,False,True,True,False,True,False,False,False,True,False,2020-02-18,,48250.0,0.9517098445595855,14.99,bought
+418370,Resident Evil 7 Biohazard,7.6,2026-08-01,game,False,False,True,True,False,False,False,False,False,False,2017-01-23,83.0,90408.0,0.9542186532165295,19.99,gift/family/other
+924970,Back 4 Blood,7.5,2022-12-29,game,False,True,True,True,False,False,False,False,False,False,2021-10-12,77.0,55489.0,0.6915244462866514,59.99,bought
+1938090,Call of Duty®,7.3,2025-05-17,game,False,True,True,True,False,False,False,False,False,False,2022-10-27,,714114.0,0.5875728525137444,,gift/family/other
+588650,Dead Cells,7.2,2026-02-25,game,False,False,True,True,True,False,False,False,False,False,2018-08-06,89.0,157899.0,0.9700694747908473,24.99,bought
+548430,Deep Rock Galactic,7.1,2024-07-24,game,False,True,True,True,False,False,False,False,False,False,2020-05-13,85.0,307274.0,0.9731217089633356,29.99,bought
+381210,Dead by Daylight,7.1,2026-06-18,game,False,True,False,True,False,False,False,False,False,False,2016-06-14,,684233.0,0.7845865370422064,19.99,bought
+285900,Gang Beasts,6.8,2022-07-17,game,False,True,False,True,True,True,False,False,True,False,2017-12-12,,55635.0,0.8601599712411252,19.99,bought
+230410,Warframe,6.7,2017-05-10,game,True,True,True,True,False,False,True,False,False,False,2013-03-25,69.0,684523.0,0.8782991952060047,,free-to-play
+3241660,R.E.P.O.,6.6,2025-04-19,game,False,True,True,True,False,False,False,False,False,True,2025-02-26,,358768.0,0.9610444632743166,9.99,gift/family/other
+3405340,Megabonk,6.5,2025-12-14,game,False,False,True,True,True,True,False,False,False,False,2025-09-18,,0.0,,9.99,gift/family/other
+1583320,Pro Soccer Online,6.4,2024-09-28,game,False,True,False,False,False,False,False,False,False,False,2025-12-05,,23700.0,0.8208016877637131,4.99,bought
+1091500,Cyberpunk 2077,6.3,2026-09-17,game,False,False,True,False,False,False,True,False,False,False,2020-12-09,86.0,913323.0,0.877853727542173,59.99,gift/family/other
+2881650,Content Warning,6.2,2024-07-28,game,False,True,False,True,True,False,False,False,False,False,2024-04-01,,73639.0,0.9295617811214166,7.99,bought
+706990,BLOCKPOST LEGACY,5.4,2022-07-12,game,True,True,False,True,True,False,False,False,False,False,2019-04-25,,16424.0,0.7471992206527034,,free-to-play
+700330,SCP: Secret Laboratory,5.4,2025-01-13,game,True,True,False,True,True,True,True,False,False,False,2017-12-29,,237172.0,0.9101538124230516,,free-to-play
+1088150,Scribble It!,5.3,2023-05-31,game,True,True,True,False,True,True,False,False,False,False,2020-10-20,,7791.0,0.8613785136696188,,free-to-play
+1283700,SUPERVIVE,5.2,2025-08-12,game,False,True,False,True,False,False,False,False,False,False,2025-07-23,,0.0,,,gift/family/other
+252490,Rust,4.7,2026-01-21,game,False,True,False,True,True,False,True,False,False,False,2018-02-08,69.0,1187058.0,0.8699339038193584,39.99,bought
+1961460,Project Playtime,4.2,2026-09-14,game,False,True,False,True,True,False,False,False,False,True,2022-12-12,,0.0,,,gift/family/other
+550,Left 4 Dead 2,3.8,2021-03-29,game,False,True,True,True,False,False,False,False,False,False,2009-11-16,89.0,828452.0,0.975798235745704,9.99,bought
+1557740,ROUNDS,3.8,2026-02-12,game,False,True,False,True,True,False,False,False,False,False,2021-04-01,,36324.0,0.9545754872811364,5.99,bought
+1245620,ELDEN RING,3.7,2026-09-21,game,False,True,True,True,False,False,True,False,False,False,2022-02-24,94.0,842447.0,0.9322841674313043,59.99,gift/family/other
+2141730,Backrooms: Escape Together,3.7,2025-06-21,game,False,True,True,True,True,True,False,False,False,True,2022-10-18,,44227.0,0.8898184367015624,9.99,bought
+588430,Fallout Shelter,3.7,2020-10-30,game,True,False,True,False,False,False,True,False,True,False,2017-03-29,63.0,84034.0,0.8781921603160625,,free-to-play
+3643170,Roadside Research,3.6,2026-05-01,game,False,True,True,True,False,True,True,False,True,True,2026-02-12,,0.0,,14.99,bought
+304390,FOR HONOR,3.5,2025-06-26,game,False,True,True,True,False,False,False,False,False,False,2017-02-13,76.0,110185.0,0.6901120842219903,29.99,bought
+646570,Slay the Spire,3.5,2026-03-10,game,False,False,True,False,True,False,False,True,False,False,2019-01-23,89.0,193883.0,0.9742679863629096,24.99,bought
+322500,SUPERHOT,3.3,2020-12-30,game,False,False,True,True,True,False,False,False,False,False,2016-02-25,82.0,27934.0,0.9203479630557744,24.99,bought
+477160,Human Fall Flat,3.1,2020-11-23,game,False,True,True,False,True,True,False,False,True,False,2016-07-22,70.0,176615.0,0.9459842029272711,19.99,bought
+1431300,Sand,3.1,2026-07-20,game,False,True,False,True,False,False,False,False,False,True,2026-06-22,,0.0,,24.99,bought
+397900,Business Tour - Online Multiplayer Board Game,3.0,2024-01-16,game,True,True,True,False,True,True,False,True,True,False,2017-07-27,,80853.0,0.5941028780626569,,free-to-play
+2981610,Sand Playtest,2.8,2026-06-15,game,False,False,False,False,False,False,False,False,False,False,2026-06-15,,0.0,,,test/demo
+3892270,Gamble With Your Friends,2.4,2026-07-24,game,False,True,True,False,True,False,False,False,True,False,2026-05-01,,0.0,,7.99,gift/family/other
+1408720,Krunker,2.4,2025-05-18,game,False,True,False,True,False,True,False,False,False,False,2021-02-01,,26746.0,0.7906602856501906,,gift/family/other
+304930,Unturned,2.4,2022-08-22,game,True,True,True,True,True,True,False,False,False,False,2017-07-07,,565839.0,0.9100751273772222,,free-to-play
+1469280,SuchArt: Creative Space,2.4,2021-01-24,game,True,False,True,True,True,True,False,False,True,False,2021-01-21,,7016.0,0.9794754846066135,,free-to-play
+1903340,Clair Obscur: Expedition 33,2.3,2026-03-27,game,False,False,True,True,False,False,True,False,False,False,2025-04-24,91.0,185958.0,0.9502145645790985,49.99,gift/family/other
+322330,Don't Starve Together,2.1,2023-05-04,game,False,True,True,True,True,False,True,True,True,False,2016-04-21,83.0,383190.0,0.9493488869751299,14.99,bought
+280160,Aragami,1.9833333333333334,2023-03-20,game,False,True,True,True,True,False,False,False,False,False,2016-10-04,71.0,10252.0,0.9000195083886071,19.99,bought
+275850,No Man's Sky,1.95,2026-03-29,game,False,True,True,True,False,False,False,False,False,False,2016-08-12,61.0,324470.0,0.8431133849046136,59.99,refunded
+2835530,Backrooms: Extractions,1.9166666666666667,2025-08-31,game,False,True,True,True,True,False,False,False,False,True,2025-04-30,,141.0,0.7163120567375887,6.99,bought
+485610,Soccer Online: Ball 3D,1.8,2024-08-27,game,False,True,True,False,False,False,False,False,False,False,2017-03-31,,4656.0,0.8917525773195877,0.99,bought
+5335510,Moon Sweepers,1.7833333333333334,2026-11-08,game,False,True,True,True,True,True,False,True,True,False,2026-10-23,,10069.0,0.7701857185420597,8.99,bought
+585420,Trailmakers,1.7666666666666666,2023-01-27,game,False,True,True,True,True,False,False,False,True,False,2019-09-18,,34946.0,0.9237394837749671,24.99,refunded
+1274570,DEVOUR,1.75,2022-08-23,game,False,True,True,False,True,False,False,False,False,False,2021-01-28,,69198.0,0.9083065984566028,9.99,bought
+439370,Midair,1.75,2018-05-27,game,False,True,False,True,True,False,False,False,False,False,2018-05-03,,847.0,0.5548996458087367,,gift/family/other
+1599340,Lost Ark,1.5666666666666667,2025-07-04,game,True,True,True,True,False,False,True,False,False,False,2022-02-11,,203209.0,0.7032808586233877,,free-to-play
+1785150,Friends vs Friends,1.4666666666666666,2024-05-22,game,False,True,False,True,True,False,False,False,False,False,2023-05-30,,10943.0,0.8363337293246824,9.99,bought
+2126550,The Outlast Trials Closed Beta,1.45,2022-10-29,game,False,False,False,False,False,False,False,False,False,False,2022-10-28,,0.0,,,test/demo
+250900,The Binding of Isaac: Rebirth,1.4166666666666667,2026-02-25,game,False,True,True,True,False,False,False,False,False,False,2014-11-04,,431300.0,0.9654370507767216,14.99,gift/family/other
+1818750,MultiVersus,1.4166666666666667,2022-07-28,game,False,True,True,True,False,False,False,False,False,False,2022-07-19,75.0,118212.0,0.7640341082123643,,gift/family/other
+4001890,How to Fish,1.2333333333333334,2026-10-04,game,False,True,True,True,True,True,False,False,True,False,2026-08-20,,0.0,,7.99,gift/family/other
+1341230,Super Buckyball Tournament Preseason,1.2333333333333334,2020-11-22,game,False,True,False,True,True,True,False,True,False,False,2020-11-19,,1244.0,0.8593247588424437,,gift/family/other
+3716600,Mage Arena,1.2166666666666666,2025-08-11,game,False,True,False,True,False,False,False,False,False,True,2025-07-24,,0.0,,2.99,bought
+690040,SUPERHOT: MIND CONTROL DELETE,1.2,2024-09-02,game,False,False,True,True,True,False,False,False,False,False,2020-07-16,78.0,9307.0,0.8510798323842269,24.99,gift/family/other
+1942280,Brotato,1.1666666666666667,2024-09-23,game,False,True,True,True,True,True,True,False,False,False,2023-06-23,,116345.0,0.9579268554729469,4.99,bought
+976310,Mortal Kombat 11,1.1666666666666667,2020-03-13,game,False,True,True,True,False,False,False,False,False,False,2019-04-23,82.0,87713.0,0.8857295953849487,49.99,gift/family/other
+3949040,RV There Yet?,1.1666666666666667,2025-10-31,game,False,True,True,True,True,False,False,False,False,False,2025-10-21,,0.0,,7.99,bought
+362890,Black Mesa,1.0333333333333334,2025-06-27,game,False,True,True,True,True,False,False,False,False,False,2020-03-06,84.0,136301.0,0.9495088077123426,19.99,bought
+461040,PICO PARK:Classic Edition,1.0333333333333334,2025-09-20,game,False,True,False,True,True,True,False,False,False,False,2016-04-27,,1513.0,0.7237276933245208,,gift/family/other
+2918300,SPLITGATE: Arena Reloaded,0.9833333333333333,2025-06-07,game,True,True,True,True,False,False,False,False,False,False,2025-05-22,,0.0,,,free-to-play
+1695840,Fear Therapy,0.95,2023-07-09,game,False,True,True,False,True,False,False,False,False,True,2021-12-24,,4651.0,0.6751236293270264,4.99,gift/family/other
+1239690,Retrowave,0.85,2022-07-12,game,False,True,True,True,True,True,False,False,True,False,2022-05-06,,13723.0,0.960504262916272,2.99,bought
+330020,Children of Morta,0.8,2023-12-18,game,False,True,True,True,True,False,True,False,False,False,2019-09-03,82.0,18645.0,0.8868865647626709,21.99,gift/family/other
+961200,Predecessor,0.6833333333333333,2024-08-23,game,True,True,True,True,True,False,True,True,False,False,2024-08-20,,18152.0,0.7105002203613927,,free-to-play
+413150,Stardew Valley,0.6833333333333333,2026-05-06,game,False,True,True,False,True,False,True,False,True,False,2016-02-26,89.0,908914.0,0.9853187430273931,14.99,bought
+1949740,Banana Shooter,0.6666666666666666,2023-09-02,game,True,True,False,True,True,True,False,False,False,False,2022-05-01,,0.0,,,free-to-play
+2909110,Nuclear Nightmare,0.6666666666666666,2025-07-03,game,False,True,True,True,True,False,False,False,False,True,2024-10-20,,11504.0,0.8231050069541029,6.99,refunded
+1195460,Last Year,0.6333333333333333,2020-02-01,game,True,True,False,True,False,False,False,False,False,False,2019-12-09,,9702.0,0.6175015460729747,,refunded
+48700,Mount & Blade: Warband,0.6333333333333333,2020-01-07,game,False,True,True,True,False,False,True,False,False,False,2010-03-31,78.0,135986.0,0.9777330019266689,19.99,gift/family/other
+3164500,Schedule I,0.6166666666666667,2026-02-15,game,False,True,True,True,True,False,False,True,True,True,2025-03-24,,296201.0,0.9781128355407308,19.99,gift/family/other
+225540,Just Cause 3,0.6,2021-04-01,game,False,False,True,True,False,False,False,False,False,False,2015-11-30,74.0,104834.0,0.8529770875860885,19.99,bought
+1128810,RISK: Global Domination,0.6,2021-01-14,game,True,True,True,False,False,True,False,True,False,False,2020-02-19,,42063.0,0.7923353065639636,,free-to-play
+2507950,Delta Force,0.5833333333333334,2024-12-14,game,True,True,True,True,False,False,False,False,False,False,2024-12-04,,0.0,,,free-to-play
+714010,Aimlabs,0.5666666666666667,2023-07-10,game,True,True,True,True,True,True,False,False,True,False,2023-06-16,,84332.0,0.9429042356400892,,free-to-play
+444640,Bloons TD Battles,0.5666666666666667,2021-01-11,game,True,False,False,True,False,False,False,True,False,False,2016-04-20,,29334.0,0.9066612122451763,,free-to-play
+760160,Vampire: The Masquerade - Bloodhunt,0.55,2023-01-23,game,False,True,False,True,False,False,False,False,False,False,2022-04-27,,57084.0,0.7608611870226333,,gift/family/other
+1167630,Teardown,0.48333333333333334,2021-05-07,game,False,True,True,True,True,False,False,True,True,False,2022-04-21,80.0,129612.0,0.9597413819708052,29.99,refunded
+2140510,Town of Salem 2,0.4666666666666667,2024-07-28,game,True,True,False,True,False,True,True,True,False,False,2023-08-25,,7784.0,0.7312435765673175,,free-to-play
+594650,Hunt: Showdown 1896,0.45,2023-11-14,game,False,True,False,True,False,False,False,False,False,False,2019-08-27,81.0,216537.0,0.7489435985535959,39.99,bought
+301520,Robocraft,0.43333333333333335,2017-05-19,game,False,True,False,True,True,False,True,False,True,False,2017-08-24,,118055.0,0.7305069670916099,,gift/family/other
+2943650,FragPunk,0.4,2025-03-08,game,True,True,False,True,False,False,False,False,False,False,2025-03-06,,0.0,,,free-to-play
+311210,Call of Duty: Black Ops III,0.36666666666666664,2025-06-19,game,False,True,True,True,False,False,False,False,False,False,2015-11-05,73.0,159698.0,0.8857405853548573,59.99,bought
+967050,Pacify,0.3333333333333333,2020-05-15,game,False,True,True,True,True,True,False,True,False,False,2019-02-22,,33009.0,0.8675512738949983,4.99,refunded
+892970,Valheim,0.3333333333333333,2025-12-28,game,False,True,True,True,True,False,True,False,False,False,2026-09-09,89.0,502674.0,0.9382203973151585,29.99,bought
+915320,Pixel Strike 3D,0.3,2021-06-02,game,True,True,True,True,True,False,True,False,False,False,2020-05-29,,12475.0,0.7397995991983968,,free-to-play
+674940,Stick Fight: The Game,0.3,2020-09-15,game,False,True,False,True,True,True,False,False,False,False,2017-09-28,,100085.0,0.9359344557126442,4.99,bought
+1450180,Haunt Chaser,0.2833333333333333,2023-09-08,game,False,True,True,True,True,False,False,False,False,False,2021-10-06,,708.0,0.6765536723163842,14.99,refunded
+601220,Zup! F,0.2833333333333333,2021-05-16,game,False,False,True,False,True,True,False,False,False,False,2019-12-11,,7751.0,0.968778222164882,1.99,refunded
+2391710,Gatekeeper: Infinity,0.26666666666666666,2023-11-13,game,False,True,True,True,True,True,True,False,True,False,2023-11-10,,0.0,,,gift/family/other
+891040,Bilardo 2D - Poolians,0.23333333333333334,2021-05-15,game,True,True,True,False,True,True,False,False,True,False,2019-12-10,,10393.0,0.8628884826325411,,free-to-play
+757240,Aimtastic,0.2,2020-09-18,game,True,False,True,True,True,False,False,False,False,False,2018-01-28,,2653.0,0.9336600075386355,,free-to-play
+1620690,Rubber Bandits: Summer Prologue,0.2,2021-06-01,game,False,True,False,True,True,False,False,False,False,False,2021-05-28,,0.0,,,test/demo
+684410,Bridge Constructor Portal,0.18333333333333332,2023-11-11,game,False,False,True,False,False,False,False,True,True,False,2017-12-20,77.0,6733.0,0.9160849547007277,9.99,bought
+3576880,Dreadline: Net Quota,0.18333333333333332,2026-10-26,game,False,True,True,True,True,False,False,False,False,False,2025-12-16,,0.0,,5.99,gift/family/other
+2239140,Grapples Galore,0.18333333333333332,2023-12-06,game,True,True,False,True,True,False,False,False,False,False,2025-02-07,,0.0,,,free-to-play
+1568590,Goose Goose Duck,0.15,2022-06-25,game,True,True,False,False,True,True,False,True,False,False,2021-10-03,,0.0,,,free-to-play
+1399780,Spellbreak,0.15,2022-07-10,game,False,True,False,True,False,False,True,False,False,False,2020-12-15,,14006.0,0.8652720262744538,,gift/family/other
+1076500,Valgrave: Immortal Plains,0.15,2020-04-05,game,True,True,False,True,True,False,False,True,False,False,2020-02-07,,940.0,0.8372340425531914,,free-to-play
+70,Half-Life,0.13333333333333333,2022-11-25,game,False,True,True,True,False,False,False,False,False,False,1998-11-19,96.0,119011.0,0.9660199477359236,9.99,bought
+657200,Hand Simulator,0.11666666666666667,2021-05-11,game,False,True,True,False,False,False,False,False,True,False,2017-07-18,,28351.0,0.8418045218863532,2.99,refunded
+1782380,SCP: Containment Breach Multiplayer,0.11666666666666667,2025-06-28,game,True,True,True,False,True,False,False,False,False,False,2021-10-25,,0.0,,,free-to-play
+1024890,Sector's Edge,0.11666666666666667,2022-07-11,game,False,True,False,True,True,False,False,True,False,True,2020-10-30,,3266.0,0.8205756276791182,,gift/family/other
+1614730,Tavern Master - Prologue,0.11666666666666667,2021-07-17,game,True,False,True,False,True,False,False,True,True,False,2021-06-24,,0.0,,,test/demo
+240,Counter-Strike: Source,0.06666666666666667,2022-07-10,game,False,True,False,True,False,False,False,False,False,False,2004-11-01,88.0,136508.0,0.9638995516746272,9.99,bought
+439700,H1Z1: Test Server,0.06666666666666667,2017-05-09,game,False,True,False,False,False,False,False,False,False,False,2016-02-24,,2565.0,0.5228070175438596,,test/demo
+619910,Just Cause™ 3: Multiplayer Mod,0.06666666666666667,2018-06-04,game,True,True,False,True,False,False,False,False,False,False,2017-07-20,,2718.0,0.7744665194996321,,test/demo
+1670780,Out of Action,0.05,2026-03-22,game,False,True,True,True,True,False,False,False,False,True,2026-01-22,,0.0,,19.99,refunded
+200210,Realm of the Mad God Exalt,0.05,2020-05-05,game,True,True,False,True,True,False,True,False,False,False,2012-02-20,82.0,47960.0,0.8284612176814011,,free-to-play
+1227690,Severed Steel,0.05,2023-10-28,game,False,False,True,True,True,False,False,False,False,False,2021-09-17,,7113.0,0.9557148882328131,24.99,refunded
+1585360,Live/Wire,0.03333333333333333,2021-06-07,game,True,True,False,True,True,False,False,False,False,False,2021-05-14,,0.0,,,free-to-play
+1280770,Redmatch 2,0.03333333333333333,2022-07-11,game,True,True,False,True,True,False,False,False,False,False,2021-06-24,,0.0,,,free-to-play
+3768760,007 First Light,0.016666666666666666,2026-08-26,game,False,False,True,True,False,False,False,False,False,False,2026-05-26,84.0,0.0,,69.99,gift/family/other
+666220,CS2D,0.016666666666666666,2022-07-11,game,True,True,True,True,True,True,False,False,False,False,2017-11-15,,10372.0,0.9027188584650984,,free-to-play
+960910,Heavy Rain,0.016666666666666666,2026-10-18,game,False,False,True,True,False,False,False,False,False,False,2020-06-18,75.0,27944.0,0.8556040652734039,19.99,gift/family/other
+1721470,Poppy Playtime,0.016666666666666666,2026-09-10,game,True,False,True,True,True,False,False,False,False,False,2021-10-12,,145375.0,0.8815889939810834,,free-to-play
+1367530,Rekt: Crash Test,0.016666666666666666,2022-06-22,game,True,True,True,True,True,False,False,False,False,False,2020-12-03,,605.0,0.8396694214876033,,free-to-play
+286940,S.K.I.L.L. - Special Force 2,0.016666666666666666,2017-05-13,game,False,True,True,True,False,False,False,True,False,False,2015-05-19,,11316.0,0.7112937433722163,,gift/family/other
+2289280,Star Survivor - Prologue,0.016666666666666666,2023-03-03,game,False,False,True,True,True,False,False,False,False,False,2023-02-17,,120.0,0.725,,test/demo
+1659420,UNCHARTED™: Hırsızlar Mirası Koleksiyonu,0.016666666666666666,2026-08-23,game,False,False,True,False,False,False,False,False,False,False,2022-10-19,,30601.0,0.9054279271919218,49.99,gift/family/other
+327030,Worms W.M.D,0.016666666666666666,2026-03-29,game,False,True,True,True,False,False,False,True,False,False,2016-08-23,79.0,10537.0,0.8569801651323906,29.99,bought
+2427520,ARC Raiders Playtest,0.0,,game,False,False,False,False,False,False,False,False,False,False,2025-10-17,,0.0,,,test/demo
+407530,ARK: Survival Of The Fittest,0.0,,game,False,True,False,True,True,False,True,True,False,False,2017-08-29,,11692.0,0.6642148477591515,,gift/family/other
+107410,Arma 3,0.0,,game,False,True,True,True,False,False,False,True,True,False,2013-09-12,74.0,230173.0,0.9058577678528759,29.99,bought
+1019100,Attack on Titan 2 - A.O.T.2 - Demo,0.0,,,,,,,,,,,,,,,,,,test/demo
+582660,Black Desert,0.0,,game,False,True,False,True,False,False,True,True,False,False,2017-05-24,80.0,63602.0,0.7532153076947266,9.99,gift/family/other
+49520,Borderlands 2,0.0,,game,False,True,True,True,False,False,True,False,False,False,2012-09-17,89.0,211243.0,0.8988084812277803,39.99,gift/family/other
+738520,Breathedge,0.0,,game,False,False,True,True,True,False,False,False,True,False,2021-02-25,71.0,14969.0,0.8249048032600708,24.99,gift/family/other
+1515950,Capcom Arcade Stadium,0.0,,game,True,True,True,True,False,False,False,False,False,False,2021-05-24,,4407.0,0.5439074200136147,59.99,free-to-play
+645630,Car Mechanic Simulator 2018,0.0,,game,False,False,True,False,False,False,False,False,True,False,2017-07-28,,48477.0,0.9140210821626751,19.99,gift/family/other
+10,Counter-Strike,0.0,,game,False,True,False,True,False,False,False,False,False,False,2000-11-01,88.0,171237.0,0.9697320088532269,9.99,gift/family/other
+80,Counter-Strike: Condition Zero,0.0,,game,False,True,True,True,False,False,False,False,False,False,2004-03-01,65.0,21625.0,0.9085317919075144,9.99,bought
+100,Counter-Strike: Condition Zero Deleted Scenes,0.0,,game,False,True,True,True,False,False,False,False,False,False,2004-03-01,65.0,14977.0,0.8975095145890365,9.99,gift/family/other
+1782210,Crab Game,0.0,,game,True,True,False,True,True,True,False,False,False,False,2021-10-29,,150828.0,0.9132521812925982,,free-to-play
+1224020,Creepy Tale,0.0,,game,False,False,True,False,True,False,False,False,False,False,2020-02-21,,2671.0,0.8648446274803444,4.99,gift/family/other
+3064370,Dark Hours: Prologue,0.0,,game,True,True,True,True,False,False,False,False,False,False,2024-07-18,,0.0,,,test/demo
+383180,Dead Island Riptide Definitive Edition,0.0,,game,False,True,True,True,False,False,False,False,False,False,2016-05-31,,6222.0,0.7590806814529091,19.99,gift/family/other
+403640,Dishonored 2,0.0,,game,False,False,True,True,False,False,False,False,False,False,2016-11-11,86.0,43328.0,0.9006416174298375,29.99,bought
+442070,Drawful 2,0.0,,game,False,True,False,False,True,True,False,True,False,False,2016-06-20,,825.0,0.9127272727272727,9.99,gift/family/other
+3808110,DREADMOOR Playtest,0.0,,game,False,False,False,False,False,False,False,False,False,False,2026-09-10,,0.0,,,test/demo
+249050,Dungeon of the ENDLESS™,0.0,,game,False,True,True,False,True,False,True,True,False,False,2014-10-27,,9432.0,0.8790288379983037,11.99,gift/family/other
+1025440,Fantasy General II,0.0,,game,False,True,True,False,False,False,False,True,False,False,2019-09-05,80.0,1235.0,0.8299595141700404,39.99,gift/family/other
+2076040,THE FINALS PLAYTEST,0.0,,game,False,False,False,False,False,False,False,False,False,False,2023-10-26,,0.0,,,test/demo
+1170880,Grimm's Hollow,0.0,,game,True,False,True,False,True,False,True,False,False,False,2019-10-30,,14699.0,0.9853051227974692,,free-to-play
+613100,House Flipper,0.0,,game,False,False,True,True,True,True,False,True,True,False,2018-05-17,67.0,93055.0,0.940035462898286,24.99,gift/family/other
+770720,Hunt: Showdown 1896 (Test Server),0.0,,game,False,False,False,False,False,False,False,False,False,False,2018-04-05,,0.0,,,test/demo
+1486630,Intravenous,0.0,,game,False,False,True,True,True,False,False,False,False,False,2021-07-26,,4813.0,0.901101184292541,19.99,gift/family/other
+2828500,The Jackbox Megapicker,0.0,,game,True,False,False,False,False,False,False,False,False,False,2024-07-29,,706.0,0.7634560906515581,,free-to-play
+1911390,Knightfall: A Daring Journey,0.0,,game,True,True,False,True,True,False,False,False,False,False,2022-04-01,,7737.0,0.8929817758821249,,free-to-play
+424840,Little Nightmares,0.0,,game,False,False,True,False,False,False,False,False,False,False,2017-04-27,81.0,52517.0,0.9485499933354914,19.99,gift/family/other
+2149010,Little Nightmares Enhanced Edition,0.0,,game,False,False,True,False,False,False,False,False,False,False,2025-10-09,,0.0,,,gift/family/other
+1507190,Machinika Museum,0.0,,game,False,False,True,False,True,True,False,False,False,False,2021-03-23,,5623.0,0.9263738218033079,7.99,gift/family/other
+43160,Metro: Last Light Complete Edition,0.0,,,,,,,,,,,,,,,,,,gift/family/other
+489520,Minion Masters,0.0,,game,True,True,True,True,True,False,True,True,False,False,2019-05-24,,65376.0,0.8938448360254527,,free-to-play
+2023760,MiniRoyale Playtest,0.0,,game,False,False,False,False,False,False,False,False,False,False,2022-07-15,,0.0,,,test/demo
+1203220,NARAKA: BLADEPOINT,0.0,,game,True,True,False,True,False,False,False,False,False,False,2021-08-11,,304359.0,0.7333740746946862,,free-to-play
+224260,No More Room in Hell,0.0,,game,True,True,False,True,True,False,False,False,False,False,2013-10-31,,77068.0,0.8987128250376291,,free-to-play
+2094600,Nowhere: Mysterious Artifacts,0.0,,game,True,True,True,True,True,False,False,False,True,True,2023-08-17,,332.0,0.3704819277108434,,free-to-play
+596350,Paladins - Public Test,0.0,,,,,,,,,,,,,,,,,,gift/family/other
+633360,Remothered: Tormented Fathers,0.0,,game,False,False,True,True,True,False,False,False,False,False,2018-01-30,77.0,1798.0,0.746384872080089,19.99,gift/family/other
+221040,Resident Evil 6,0.0,,game,False,True,True,True,False,False,False,False,False,False,2013-03-21,69.0,52958.0,0.7773707466294044,19.99,bought
+1557990,Retail Royale,0.0,,game,False,True,False,True,False,False,False,True,False,False,2023-05-06,,5460.0,0.7677655677655678,4.99,gift/family/other
+700580,Rust - Staging Branch,0.0,,,,,,,,,,,,,,,,,,test/demo
+3205720,Schedule I: Free Sample,0.0,,demo,True,True,True,True,True,False,False,False,True,False,2024-12-09,,0.0,,,test/demo
+1172620,Sea of Thieves,0.0,,game,False,True,False,True,False,False,False,False,False,False,2020-06-03,,324086.0,0.8888350622982788,39.99,bought
+1482620,Slappyball,0.0,,game,True,True,True,False,False,True,False,False,False,False,2024-11-07,,0.0,,,free-to-play
+3601700,Soul Slasher,0.0,,game,True,True,False,True,True,True,False,False,False,False,2025-09-12,,0.0,,,free-to-play
+2889840,Spectre Divide Playtest,0.0,,game,False,False,False,False,False,False,False,False,False,False,2024-08-07,,0.0,,,test/demo
+1619990,SUPER PEOPLE Testing Grounds,0.0,,game,False,False,False,False,False,False,False,False,False,False,2022-08-11,,0.0,,,gift/family/other
+623990,Tom Clancy's Rainbow Six Siege - Test Server,0.0,,,,,,,,,,,,,,,,,,test/demo
+1786950,Treason,0.0,,game,True,True,False,True,True,True,True,True,False,False,2023-01-31,,0.0,,,free-to-play
+616560,Ultimate Epic Battle Simulator,0.0,,game,False,False,True,True,True,False,False,True,True,False,2017-06-01,,8608.0,0.7775325278810409,14.99,gift/family/other
+1035510,Ultimate Zombie Defense,0.0,,game,False,True,True,True,False,True,False,True,False,False,2020-12-08,,3188.0,0.8597867001254705,4.99,gift/family/other
+408900,Unfortunate Spacemen,0.0,,game,True,True,True,True,True,False,False,True,False,False,2020-06-12,,7559.0,0.8599021034528377,,free-to-play
+2818260,Vigor,0.0,,game,True,True,False,True,False,False,False,False,False,False,2024-09-18,,6592.0,0.4685983009708738,,free-to-play
+552500,Warhammer: Vermintide 2,0.0,,game,False,True,True,True,True,False,True,False,False,False,2018-03-08,82.0,91288.0,0.8471978792393304,29.99,gift/family/other
