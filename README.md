@@ -1,13 +1,29 @@
 # Do I Actually Play the Games I Buy on Sale?
 **DSA 210 course project** · Yusuf Berkan Çetin
 
-> 🚧 **Status: data collection done, analysis in progress.** Results will be added here.
+> 🚧 **Status: hypothesis tests done, machine learning in progress.**
 
 ## Progress
 - [x] Project proposal
 - [x] Data collection & preparation — [`src/`](src/), cleaned tables in [`data/processed/`](data/processed/)
-- [ ] Exploratory analysis & hypothesis tests
+- [x] Exploratory analysis & hypothesis tests — [`analysis.ipynb`](analysis.ipynb)
 - [ ] Machine learning & final report
+
+## First results
+Games I bought at **full price** I played a median of **16.7 hours**; games I bought at **75%+ off**, a median of
+**1 hour**, and 1 in 5 of them I never launched.
+
+![Playtime by discount group](figures/02_discount_vs_playtime.png)
+
+| | Hypothesis | Result |
+|---|---|---|
+| **H1** | Deeper discount → less playtime | ✅ Supported: Spearman ρ = −0.40, p < 0.001 |
+| **H2** | H1 holds after controls | ✅ Supported: −0.23 log-hours per +10 pp discount (p < 0.001), robust OLS with 6 controls |
+| **H3** | Seasonal-sale purchases played less | ❌ Not supported (p = 0.19); disappears once discount is controlled for |
+| **H4** | Deep discounts refunded more | ❌ Not supported (30% vs 22%, Fisher p = 0.60) |
+| **H5** | Paid games played more than free ones | ✅ Supported: median 3.8 h vs 0.6–0.7 h, p < 0.001 |
+
+Full tests, regression tables and robustness checks are in [`analysis.ipynb`](analysis.ipynb).
 
 ## Motivation
 Steam sales are designed to make "−80%" feel like a bargain. But a game you never play is not a bargain at any
