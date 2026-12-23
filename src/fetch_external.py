@@ -90,6 +90,7 @@ def main():
     appids = list(lib["appid"])
 
     # Refunded games are no longer in the library -> look their appid up by name
+    # ("İ" marks a refund, from Turkish "İade": the raw exports are in Turkish)
     refunded = sorted({ln.split("|")[1].split(" || ")[0].strip()
                        for ln in (RAW / "purchases_raw.txt").read_text(encoding="utf-8").splitlines()[1:]
                        if "|İ|" in ln})

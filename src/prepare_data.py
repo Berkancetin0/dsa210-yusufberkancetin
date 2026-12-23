@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW, EXT, PROC = (ROOT / "data" / d for d in ("raw", "external", "processed"))
 SNAPSHOT = pd.Timestamp("2026-12-01")  # date the library playtimes were exported
 
+# My Steam account is set to Turkish, so the raw exports are too. The Turkish strings in this file
+# match that text: month abbreviations, "saat" = hours, "dakika" = minutes, "İ" / "İade" = refund.
 MONTHS = {"oca": 1, "şub": 2, "mar": 3, "nis": 4, "may": 5, "haz": 6,
           "tem": 7, "ağu": 8, "eyl": 9, "eki": 10, "kas": 11, "ara": 12}
 
